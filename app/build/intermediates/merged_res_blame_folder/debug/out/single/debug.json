@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-merged_res-22:\\layout_item_tarefa.xml.flat",
+        "source": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-main-24:\\layout\\item_tarefa.xml"
+    },
+    {
+        "merged": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-merged_res-22:\\layout_activity_cadastro.xml.flat",
+        "source": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-main-24:\\layout\\activity_cadastro.xml"
+    },
+    {
+        "merged": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-merged_res-22:\\layout_activity_detalhes.xml.flat",
+        "source": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-main-24:\\layout\\activity_detalhes.xml"
+    },
+    {
+        "merged": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-merged_res-22:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\josee\\.gradle\\daemon\\8.5\\com.exemplo.tarefas.app-main-24:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.exemplo.tarefas.app-merged_res-22:/layout_item_tarefa.xml.flat",
+        "source": "com.exemplo.tarefas.app-main-24:/layout/item_tarefa.xml"
+    }
+]
